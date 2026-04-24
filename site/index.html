@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NewCryptoToken (NCT)</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <p class="badge">NEW TOKEN</p>
+      <h1>NewCryptoToken (NCT)</h1>
+      <p class="subtitle">A fast, community-first cryptocurrency for creators and builders.</p>
+      <div class="cta-row">
+        <a href="#tokenomics" class="btn primary">View Tokenomics</a>
+        <a href="#wallet" class="btn secondary">Connect Wallet</a>
+      </div>
+    </header>
+
+    <main>
+      <section id="about" class="card">
+        <h2>About NCT</h2>
+        <p>
+          NCT is an ERC-20 compatible token intended for tipping, creator rewards, and
+          ecosystem payments.
+        </p>
+      </section>
+
+      <section id="tokenomics" class="card">
+        <h2>Tokenomics</h2>
+        <ul>
+          <li>Total supply: <strong>1,000,000,000 NCT</strong></li>
+          <li>Community rewards: <strong>40%</strong></li>
+          <li>Liquidity: <strong>25%</strong></li>
+          <li>Treasury: <strong>20%</strong></li>
+          <li>Team (locked): <strong>15%</strong></li>
+        </ul>
+      </section>
+
+      <section id="wallet" class="card">
+        <h2>Wallet</h2>
+        <p>Connect MetaMask to display your active wallet address.</p>
+        <button id="connectBtn" class="btn primary">Connect MetaMask</button>
+        <p id="walletStatus" class="status">Not connected</p>
+      </section>
+
+      <section class="card">
+        <h2>Roadmap</h2>
+        <ol>
+          <li>Q2: Smart contract deployment and audit.</li>
+          <li>Q3: Community launch and staking.</li>
+          <li>Q4: DAO governance and ecosystem grants.</li>
+        </ol>
+      </section>
+    </main>
+
+    <footer>
+      <small>© <span id="year"></span> NewCryptoToken. All rights reserved.</small>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
