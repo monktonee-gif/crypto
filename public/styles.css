@@ -1,0 +1,83 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+}
+
+body {
+  margin: 0;
+  background: #0b1020;
+  color: #e9ecf1;
+}
+
+.app {
+  max-width: 860px;
+  margin: 0 auto;
+  min-height: 100vh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: 16px;
+  padding: 24px;
+}
+
+header h1 {
+  margin: 0 0 8px;
+}
+
+header p {
+  margin: 0;
+  color: #a8b2c1;
+}
+
+.chat {
+  background: #111834;
+  border: 1px solid #253252;
+  border-radius: 12px;
+  padding: 16px;
+  overflow-y: auto;
+  max-height: 62vh;
+}
+
+.message {
+  margin-bottom: 12px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+}
+
+.message.user {
+  color: #8ad4ff;
+}
+
+.message.assistant {
+  color: #dfe4ec;
+}
+
+.composer {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 12px;
+}
+
+textarea {
+  resize: vertical;
+  border-radius: 10px;
+  border: 1px solid #314470;
+  background: #151f42;
+  color: #e9ecf1;
+  padding: 12px;
+  font: inherit;
+}
+
+button {
+  border: none;
+  border-radius: 10px;
+  padding: 0 18px;
+  background: #4169e1;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: wait;
+}
